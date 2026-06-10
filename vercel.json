@@ -1,0 +1,8 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/server-status",
+      "schedule": "0 * * * *"
+    }
+  ]
+}
